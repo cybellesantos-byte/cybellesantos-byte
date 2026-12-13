@@ -10,6 +10,12 @@
 
 <br>
 
+<img width="100%" src="assets/titulo-atuando.svg" alt="Atuando agora" />
+
+<img width="100%" src="assets/atuando.svg" alt="Extensionista no Apps4Society (UFPB): estou na pesquisa e vou atuar como engenheira de software. Um dos projetos que estudo é a criação de um sistema de letramento digital, para pessoas idosas usarem o celular com autonomia. Diretora de Pesquisa da SLOTH, liga de ética em Engenharia de Software." />
+
+<br>
+
 <img width="100%" src="assets/titulo-sobre-mim.svg" alt="Sobre mim" />
 
 Sou estudante do **4º período de Sistemas de Informação** na **UFPB, Campus IV** (Rio Tinto, PB).
@@ -82,8 +88,6 @@ anotações e um dashboard com o resumo dos estudos.
 
 <img width="100%" src="assets/titulo-fora-do-codigo.svg" alt="Fora do código" />
 
-- 🦥 **Diretora de Pesquisa da SLOTH**, a Liga Acadêmica de Ética em Engenharia de Software da UFPB Campus IV.
-  Organizo leituras e discussões de artigos, as duplas de pesquisa e a comunicação com integrantes e professores.
 - 📖 Sempre com um livro por perto.
 - 🎸 Nas horas livres, violão.
 
