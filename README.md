@@ -10,21 +10,17 @@
 
 <br>
 
-<img width="100%" src="assets/titulo-atuando.svg" alt="Atuando agora" />
-
-<img width="100%" src="assets/atuando.svg" alt="Extensionista no Apps4Society (UFPB): estou na pesquisa e vou atuar como engenheira de software. Um dos projetos que estudo é a criação de um sistema de letramento digital, para pessoas idosas usarem o celular com autonomia. Diretora de Pesquisa da SLOTH, liga de ética em Engenharia de Software." />
-
-<br>
-
 <img width="100%" src="assets/titulo-sobre-mim.svg" alt="Sobre mim" />
 
 Sou estudante do **4º período de Sistemas de Informação** na **UFPB, Campus IV** (Rio Tinto, PB).
 
-**Antes do código, veio o balcão.** Sou técnica em Comércio, já estagiei na área e ajudo
-na pastelaria da família. Foi lá que aprendi que um sistema só é bom quando resolve o
-problema de quem está do outro lado. Por isso gosto de **entender a regra de negócio
-antes de escrever a primeira linha**, e de conseguir explicar cada parte do que construo.
+**Antes do código, veio o balcão.** Sou técnica em Comércio e já estagiei
+na área. Foi aí que aprendi que um sistema só é bom quando resolve o problema de quem está do
+outro lado. Por isso gosto de **entender a regra de negócio antes de escrever a primeira
+linha**, e de conseguir explicar cada parte do que construo.
 
+- 🔬 **Extensionista no Apps4Society:** atuo na pesquisa dos projetos e vou atuar também como engenheira de software
+- 🦥 **Diretora de Pesquisa da SLOTH:** liga de ética em Engenharia de Software
 - 🎯 **Foco:** desenvolvimento **full stack**, com base no backend em Java
 - 📚 **Estudando agora:** React, estruturas de dados (árvores de busca, heaps e Skip List) e arquitetura backend
 - 🧪 **Me importo com:** testes, segurança e operações que não podem dar errado (como dinheiro)
