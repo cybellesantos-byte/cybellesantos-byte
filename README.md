@@ -48,6 +48,20 @@ a cada mudança, e o site só é publicado se todos passarem.
 
 `Java 25` `Spring Boot` `PostgreSQL` `Testcontainers` `JavaScript` `Docker` `GitHub Actions`
 
+### ♻️ Mandabaa
+
+**Plataforma que conecta cidadãos a cooperativas de reciclagem de PET**, projeto de
+Engenharia de Software em equipe (UFPB). O cidadão acumula pontos pelas entregas e troca por
+cupons de desconto ou cashback; as empresas parceiras gerenciam ofertas e acompanham o impacto.
+
+- **Minha parte:** busca de pontos de coleta feita com TDD (teste primeiro, depois o código), testes e QA, e correções de segurança e acesso.
+- **Qualidade:** mais de 150 testes automatizados, com roteiros e checklists de aceitação.
+- **Segurança:** login com Spring Security e JWT, com perfis de cidadão e de empresa.
+
+<sub>🤝 Projeto em equipe: o código está no repositório de uma colega.</sub>
+
+`Java 21` `Spring Boot` `Spring Security` `JWT` `PostgreSQL` `JUnit` `Mockito` `Docker`
+
 ### 🩺 Vitallis
 
 **Gestão para profissionais autônomos da saúde**, projeto pessoal: contas, pacientes,
