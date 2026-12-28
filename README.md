@@ -12,7 +12,7 @@
 
 <img width="100%" src="assets/titulo-sobre-mim.svg" alt="Sobre mim" />
 
-Sou estudante do **4º período de Sistemas de Informação** na **UFPB, Campus IV** (Rio Tinto, PB).
+Sou estudante do **5º período de Sistemas de Informação** na **UFPB, Campus IV** (Rio Tinto, PB).
 
 **Antes do código, veio o balcão.** Sou técnica em Comércio e já estagiei
 na área. Foi aí que aprendi que um sistema só é bom quando resolve o problema de quem está do
