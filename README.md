@@ -115,7 +115,7 @@ cupons de desconto ou cashback; as empresas parceiras gerenciam ofertas e acompa
 <img width="100%" src="assets/titulo-ferramentas.svg" alt="Ferramentas do dia a dia" />
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=java,spring,postgres,docker,maven,git,github,githubactions,postman,idea,vscode,html,css,bootstrap,js&perline=8" alt="Java, Spring, PostgreSQL, Docker, Maven, Git, GitHub, GitHub Actions, Postman, IntelliJ, VS Code, HTML, CSS, Bootstrap, JavaScript" />
+  <img src="https://skillicons.dev/icons?i=java,spring,postgres,docker,maven,git,github,githubactions,idea,vscode,html,css,bootstrap,js&perline=8" alt="Java, Spring, PostgreSQL, Docker, Maven, Git, GitHub, GitHub Actions, IntelliJ, VS Code, HTML, CSS, Bootstrap, JavaScript" />
 </p>
 
 <br>
