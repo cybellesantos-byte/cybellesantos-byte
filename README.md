@@ -75,16 +75,24 @@ agendamentos e controle financeiro, com cobranças, pagamentos, pacotes de sess�
 
 ### 📚 EDUPlanner
 
-**Organizador de estudos**, projeto acadêmico em equipe: disciplinas, tarefas, eventos,
-anotações e um dashboard com o resumo dos estudos.
+**Organizador de estudos**, projeto de faculdade que continuei e melhorei. Nasceu em equipe na
+disciplina de POO e, depois da entrega, segui evoluindo por conta própria. Hoje está **no ar**.
 
-- **Backend:** Javalin com páginas em Thymeleaf e acesso ao banco direto por JDBC (pool HikariCP).
-- **Segurança:** login com JWT e senhas protegidas com BCrypt.
-- **Testes e entrega:** JUnit, Mockito e testes HTTP de integração, com pipeline no GitHub Actions.
+Disciplinas com notas e faltas, tarefas, planejamento da semana, cronômetro de estudo, anotações e
+metas, com avisos de prazo e de faltas perto do limite.
 
-`Java 25` `Javalin` `Thymeleaf` `PostgreSQL` `JDBC` `JWT` `Docker` `GitHub Actions`
+- **Backend:** Javalin com páginas em Thymeleaf, PostgreSQL por JDBC (HikariCP) e migrações com Flyway.
+- **Segurança:** login com JWT e BCrypt, recuperação de senha por link de uso único e dados de cada pessoa isolados no banco (RLS).
+- **Testes e entrega:** mais de 1.100 testes (JUnit, Mockito e Testcontainers) rodando no GitHub Actions; Docker e Render.
 
-<sub>🔒 Vitallis e EDUPlanner são privados. Posso mostrar o código e explicar as decisões numa conversa.</sub>
+<p align="center">
+  <a href="https://eduplanner-br.onrender.com"><img src="https://img.shields.io/badge/Abrir_o_sistema-0f766e?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Abrir o sistema" height="36" /></a>
+  <a href="https://github.com/cybellesantos-byte/eduplanner-br"><img src="https://img.shields.io/badge/Ver_o_c%C3%B3digo-24292f?style=for-the-badge&logo=github&logoColor=white" alt="Ver o código" height="36" /></a>
+</p>
+
+`Java 25` `Javalin` `Thymeleaf` `PostgreSQL` `Flyway` `JWT` `Testcontainers` `Docker` `GitHub Actions`
+
+<sub>🔒 O Vitallis é privado. Posso mostrar o código e explicar as decisões numa conversa.</sub>
 
 <br>
 
