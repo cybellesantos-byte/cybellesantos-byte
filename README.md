@@ -12,7 +12,7 @@
 
 <img width="100%" src="assets/titulo-na-faculdade.svg" alt="Na faculdade" />
 
-- **Extensionista no Apps4Society:** atuo na pesquisa dos projetos e vou atuar também como engenheira de software
+- **Extensionista no Apps4Society:** atuo em duas frentes, como **pesquisadora** nos projetos e como **engenheira de software**
 - **Diretora de Pesquisa da SLOTH:** liga acadêmica de ética em Engenharia de Software da UFPB (Out/2026 → Out/2027)
 
 <br>
