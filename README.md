@@ -10,6 +10,13 @@
 
 <br>
 
+<img width="100%" src="assets/titulo-na-faculdade.svg" alt="Na faculdade" />
+
+- **Extensionista no Apps4Society:** atuo na pesquisa dos projetos e vou atuar também como engenheira de software
+- **Diretora de Pesquisa da SLOTH:** liga acadêmica de ética em Engenharia de Software da UFPB (Out/2026 → Out/2027)
+
+<br>
+
 <img width="100%" src="assets/titulo-sobre-mim.svg" alt="Sobre mim" />
 
 Sou estudante do **5º período de Sistemas de Informação** na **UFPB, Campus IV** (Rio Tinto, PB).
@@ -19,8 +26,6 @@ na área. Foi aí que aprendi que um sistema só é bom quando resolve o problem
 outro lado. Por isso gosto de **entender a regra de negócio antes de escrever a primeira
 linha**, e de conseguir explicar cada parte do que construo.
 
-- 🔬 **Extensionista no Apps4Society:** atuo na pesquisa dos projetos e vou atuar também como engenheira de software
-- 🦥 **Diretora de Pesquisa da SLOTH:** liga de ética em Engenharia de Software
 - 🎯 **Foco:** desenvolvimento **full stack**, com base no backend em Java
 - 📚 **Estudando agora:** React, estruturas de dados (árvores de busca, heaps e Skip List) e arquitetura backend
 - 🧪 **Me importo com:** testes, segurança e operações que não podem dar errado (como dinheiro)
