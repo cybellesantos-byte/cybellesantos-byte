@@ -31,6 +31,10 @@ linha**, e de conseguir explicar cada parte do que construo.
 
 <img width="100%" src="assets/titulo-projetos.svg" alt="Projetos" />
 
+<br>
+
+<br>
+
 ### 🥟 Galo & Cia
 
 **Gestão de pastelaria e peixaria**, em uso real pela minha família.
@@ -48,6 +52,10 @@ a cada mudança, e o site só é publicado se todos passarem.
 
 `Java 25` `Spring Boot` `PostgreSQL` `Testcontainers` `JavaScript` `Docker` `GitHub Actions`
 
+<br>
+
+<br>
+
 ### ♻️ Mandabaa
 
 **Plataforma que conecta cidadãos a cooperativas de reciclagem de PET**, projeto de
@@ -62,6 +70,10 @@ cupons de desconto ou cashback; as empresas parceiras gerenciam ofertas e acompa
 
 `Java 21` `Spring Boot` `Spring Security` `JWT` `PostgreSQL` `JUnit` `Mockito` `Docker`
 
+<br>
+
+<br>
+
 ### 🩺 Vitallis
 
 **Gestão para profissionais autônomos da saúde**, projeto pessoal: contas, pacientes,
@@ -72,6 +84,10 @@ agendamentos e controle financeiro, com cobranças, pagamentos, pacotes de sess�
 - **Segurança:** login com Spring Security e JWT assinado com chaves RSA.
 
 `Java 25` `Spring Boot` `Spring Security` `JWT (RSA)` `PostgreSQL` `Flyway` `Testcontainers`
+
+<br>
+
+<br>
 
 ### 📚 EDUPlanner
 
