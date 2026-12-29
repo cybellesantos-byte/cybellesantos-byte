@@ -56,39 +56,6 @@ a cada mudança, e o site só é publicado se todos passarem.
 
 <br>
 
-### ♻️ Mandabaa
-
-**Plataforma que conecta cidadãos a cooperativas de reciclagem de PET**, projeto de
-Engenharia de Software em equipe (UFPB). O cidadão acumula pontos pelas entregas e troca por
-cupons de desconto ou cashback; as empresas parceiras gerenciam ofertas e acompanham o impacto.
-
-- **Minha parte:** busca de pontos de coleta feita com TDD (teste primeiro, depois o código), testes e QA, e correções de segurança e acesso.
-- **Qualidade:** mais de 150 testes automatizados, com roteiros e checklists de aceitação.
-- **Segurança:** login com Spring Security e JWT, com perfis de cidadão e de empresa.
-
-<sub>🤝 Projeto em equipe: o código está no repositório de uma colega.</sub>
-
-`Java 21` `Spring Boot` `Spring Security` `JWT` `PostgreSQL` `JUnit` `Mockito` `Docker`
-
-<br>
-
-<br>
-
-### 🩺 Vitallis
-
-**Gestão para profissionais autônomos da saúde**, projeto pessoal: contas, pacientes,
-agendamentos e controle financeiro, com cobranças, pagamentos, pacotes de sessões e créditos.
-
-- **Multi-tenant:** cada profissional só enxerga os próprios dados, com controle de acesso por conta e papel.
-- **Dinheiro sem erro:** transações garantem que um pagamento nunca fique registrado pela metade.
-- **Segurança:** login com Spring Security e JWT assinado com chaves RSA.
-
-`Java 25` `Spring Boot` `Spring Security` `JWT (RSA)` `PostgreSQL` `Flyway` `Testcontainers`
-
-<br>
-
-<br>
-
 ### 📚 EDUPlanner
 
 **Organizador de estudos**, projeto de faculdade que continuei e melhorei. Nasceu em equipe na
@@ -108,7 +75,40 @@ metas, com avisos de prazo e de faltas perto do limite.
 
 `Java 25` `Javalin` `Thymeleaf` `PostgreSQL` `Flyway` `JWT` `Testcontainers` `Docker` `GitHub Actions`
 
+<br>
+
+<br>
+
+### 🩺 Vitallis
+
+**Gestão para profissionais autônomos da saúde**, projeto pessoal: contas, pacientes,
+agendamentos e controle financeiro, com cobranças, pagamentos, pacotes de sessões e créditos.
+
+- **Multi-tenant:** cada profissional só enxerga os próprios dados, com controle de acesso por conta e papel.
+- **Dinheiro sem erro:** transações garantem que um pagamento nunca fique registrado pela metade.
+- **Segurança:** login com Spring Security e JWT assinado com chaves RSA.
+
+`Java 25` `Spring Boot` `Spring Security` `JWT (RSA)` `PostgreSQL` `Flyway` `Testcontainers`
+
 <sub>🔒 O Vitallis é privado. Posso mostrar o código e explicar as decisões numa conversa.</sub>
+
+<br>
+
+<br>
+
+### ♻️ Mandabaa
+
+**Plataforma que conecta cidadãos a cooperativas de reciclagem de PET**, projeto de
+Engenharia de Software em equipe (UFPB). O cidadão acumula pontos pelas entregas e troca por
+cupons de desconto ou cashback; as empresas parceiras gerenciam ofertas e acompanham o impacto.
+
+- **Minha parte:** busca de pontos de coleta feita com TDD (teste primeiro, depois o código), testes e QA, e correções de segurança e acesso.
+- **Qualidade:** mais de 150 testes automatizados, com roteiros e checklists de aceitação.
+- **Segurança:** login com Spring Security e JWT, com perfis de cidadão e de empresa.
+
+<sub>🤝 Projeto em equipe: o código está no repositório de uma colega.</sub>
+
+`Java 21` `Spring Boot` `Spring Security` `JWT` `PostgreSQL` `JUnit` `Mockito` `Docker`
 
 <br>
 
