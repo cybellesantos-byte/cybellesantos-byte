@@ -43,6 +43,10 @@ Tirou o controle do caderno: caixa, vendas, despesas, repasses e relatórios, ma
 cardápio para o cliente pedir pelo WhatsApp. **291 testes** rodam no GitHub Actions
 a cada mudança, e o site só é publicado se todos passarem.
 
+**Como testei:** os testes rodam contra um PostgreSQL de verdade, e não um banco de mentira. Cobrem as regras do
+caixa (sangria maior que o dinheiro da gaveta é recusada; sem caixa aberto não há venda), permissões e o cardápio
+público. Quebrei cada regra importante de propósito para ver o teste falhar.
+
 <p align="center">
   <a href="https://cybellesantos-byte.github.io/galo-e-cia-demo/"><img src="https://img.shields.io/badge/Testar_a_demo-0f766e?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Testar a demo" height="36" /></a>
   <a href="https://cybellesantos-byte.github.io/galo-e-cia-demo/cardapio.html"><img src="https://img.shields.io/badge/Ver_o_card%C3%A1pio-c2410c?style=for-the-badge&logo=whatsapp&logoColor=white" alt="Ver o cardápio" height="36" /></a>
@@ -66,7 +70,8 @@ metas, com avisos de prazo e de faltas perto do limite.
 
 - **Backend:** Javalin com páginas em Thymeleaf, PostgreSQL por JDBC (HikariCP) e migrações com Flyway.
 - **Segurança:** login com JWT e BCrypt, recuperação de senha por link de uso único e dados de cada pessoa isolados no banco (RLS).
-- **Testes e entrega:** mais de 1.100 testes (JUnit, Mockito e Testcontainers) rodando no GitHub Actions; Docker e Render.
+- **Como é testado:** mais de 1.100 testes (JUnit, Mockito e Testcontainers) com PostgreSQL de verdade, incluindo o isolamento entre usuários (a busca não mostra dados de outra pessoa), a segurança do login e testes que conferem o próprio CI. Rodam no GitHub Actions a cada mudança.
+- **Entrega:** Docker e Render.
 
 <p align="center">
   <a href="https://eduplanner-br.onrender.com"><img src="https://img.shields.io/badge/Abrir_o_sistema-0f766e?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Abrir o sistema" height="36" /></a>
@@ -87,6 +92,7 @@ agendamentos e controle financeiro, com cobranças, pagamentos, pacotes de sess�
 - **Multi-tenant:** cada profissional só enxerga os próprios dados, com controle de acesso por conta e papel.
 - **Dinheiro sem erro:** transações garantem que um pagamento nunca fique registrado pela metade.
 - **Segurança:** login com Spring Security e JWT assinado com chaves RSA.
+- **Como testei:** mais de 340 testes, com PostgreSQL de verdade, e testes de concorrência para o dinheiro: dois pagamentos ao mesmo tempo não podem deixar o registro pela metade. Provei cada trava quebrando-a de propósito e vendo o teste falhar.
 
 `Java 25` `Spring Boot` `Spring Security` `JWT (RSA)` `PostgreSQL` `Flyway` `Testcontainers`
 
@@ -102,7 +108,7 @@ agendamentos e controle financeiro, com cobranças, pagamentos, pacotes de sess�
 Engenharia de Software em equipe (UFPB). O cidadão acumula pontos pelas entregas e troca por
 cupons de desconto ou cashback; as empresas parceiras gerenciam ofertas e acompanham o impacto.
 
-- **Minha parte:** busca de pontos de coleta feita com TDD (teste primeiro, depois o código), testes e QA, e correções de segurança e acesso.
+- **Minha parte:** busca de pontos de coleta feita com TDD (testes escritos primeiro, 36 falhando; depois a implementação mínima e a refatoração), erros de acesso reproduzidos em teste antes de corrigir (um usuário vendo dados de outro), roteiros e checklists de aceite.
 - **Qualidade:** mais de 150 testes automatizados, com roteiros e checklists de aceitação.
 - **Segurança:** login com Spring Security e JWT, com perfis de cidadão e de empresa.
 
